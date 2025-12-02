@@ -217,5 +217,13 @@ The notebook also generates several diagnostic plots:
   - *Bottom‑left*: **Time‑series comparison** – overlay of true and predicted log‑returns for the first ~200 samples to visually assess tracking.
   - *Bottom‑right*: **Residuals vs predicted** – residuals plotted against predictions, with a zero line, to reveal heteroskedasticity or systematic bias.
 
-To reproduce these numbers and plots, open `crypto_forecast_pipeline.ipynb` in Jupyter, run all cells with a compatible environment (see `NOTEBOOK_GUIDE.md`), and review the training and evaluation sections.
+Below is a snapshot of the six main notebook output figures saved in the repository root:
 
+![Output 1](output1.png)
+![Output 2](output2.png)
+![Output 3](output3.png)
+![Output 4](output4.png)
+![Output 5](output5.png)
+![Output 6](output6.png)
+
+To reproduce these numbers and plots, open `crypto_forecast_pipeline.ipynb` in Jupyter, run all cells with a compatible environment (see `NOTEBOOK_GUIDE.md`), and review the training and evaluation sections.
